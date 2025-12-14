@@ -21,7 +21,6 @@ Features:
 - Sum of series calculation
 - Uses functions and switch case
 
----
 
 ### 2 Leap Year Range Finder
 **File:** `problem2.sh`
@@ -31,7 +30,6 @@ Features:
 - Displays all leap years in the range
 - Counts total leap years
 
----
 
 ### 3 Student Result Processing System
 **File:** `problem3.sh`
@@ -43,7 +41,6 @@ Features:
 - Counts pass and fail students
 - Displays final summary
 
----
 
 ##  How to Run
 ```bash
